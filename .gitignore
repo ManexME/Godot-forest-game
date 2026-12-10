@@ -1,0 +1,7 @@
+.godot/
+anterior/
+*.translation
+builds/
+export/
+.DS_Store
+Thumbs.db

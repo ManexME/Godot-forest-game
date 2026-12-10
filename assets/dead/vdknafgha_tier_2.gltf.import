@@ -1,0 +1,336 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://fd54wp0fyi2r"
+path="res://.godot/imported/vdknafgha_tier_2.gltf-b1350927d3bf09a147201312de6d7a91.scn"
+
+[deps]
+
+source_file="res://assets/dead/vdknafgha_tier_2.gltf"
+dest_files=["res://.godot/imported/vdknafgha_tier_2.gltf-b1350927d3bf09a147201312de6d7a91.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/root_script=null
+mesh_library/use_node_names_as_mesh_names=false
+array_mesh/deduplicate_surfaces=true
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+materials/extract=0
+materials/extract_format=0
+materials/extract_path=""
+_subresources={
+"meshes": {
+"vdknafgha_tier_2_SM_vdknafgha_VarA": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarA.res",
+"save_to_file/path": "uid://c0s1l8ovx14b4"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarA_LOD1": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarA_LOD1.res",
+"save_to_file/path": "uid://duodktk0lav3b"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarA_LOD2": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarA_LOD2.res",
+"save_to_file/path": "uid://ccmrgwrqb5ndg"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarA_LOD3": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarA_LOD3.res",
+"save_to_file/path": "uid://uysjv5pw7qxu"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarB": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarB.res",
+"save_to_file/path": "uid://dh8x3fse56smk"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarB_LOD1": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarB_LOD1.res",
+"save_to_file/path": "uid://b6hedr5wrw1jj"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarB_LOD2": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarB_LOD2.res",
+"save_to_file/path": "uid://cgnvkf2qyf35d"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarB_LOD3": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarB_LOD3.res",
+"save_to_file/path": "uid://dn1fi2mecid81"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarC": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarC.res",
+"save_to_file/path": "uid://drie2yt0f5rrs"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarC_LOD1": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarC_LOD1.res",
+"save_to_file/path": "uid://bfqc35jv8c0vg"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarC_LOD2": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarC_LOD2.res",
+"save_to_file/path": "uid://duahvfwcftayd"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarC_LOD3": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarC_LOD3.res",
+"save_to_file/path": "uid://cxagwqpspgymf"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarD": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarD.res",
+"save_to_file/path": "uid://1abq3m0kxojv"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarD_LOD1": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarD_LOD1.res",
+"save_to_file/path": "uid://dia0q7v464px4"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarD_LOD2": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarD_LOD2.res",
+"save_to_file/path": "uid://2x3ilt56o2ud"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarD_LOD3": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarD_LOD3.res",
+"save_to_file/path": "uid://bdon3gvgs6gj"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarE": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarE.res",
+"save_to_file/path": "uid://cw471udg4ksdk"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarE_LOD1": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarE_LOD1.res",
+"save_to_file/path": "uid://b4lgm6h2yg31n"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarE_LOD2": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarE_LOD2.res",
+"save_to_file/path": "uid://bm6a8kvojwogv"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarE_LOD3": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarE_LOD3.res",
+"save_to_file/path": "uid://srssilfn7gkk"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarF": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarF.res",
+"save_to_file/path": "uid://8w8xoqtjlnb2"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarF_LOD1": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarF_LOD1.res",
+"save_to_file/path": "uid://c5lnhk2lb33a8"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarF_LOD2": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarF_LOD2.res",
+"save_to_file/path": "uid://do5d5a88ispos"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarF_LOD3": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarF_LOD3.res",
+"save_to_file/path": "uid://bmveyxg2f56w5"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarG": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarG.res",
+"save_to_file/path": "uid://g0v5oshaa8rx"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarG_LOD1": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarG_LOD1.res",
+"save_to_file/path": "uid://dlqlewjklkpc8"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarG_LOD2": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarG_LOD2.res",
+"save_to_file/path": "uid://ig5i3jlngh7b"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarG_LOD3": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarG_LOD3.res",
+"save_to_file/path": "uid://da4lbhnlh2cob"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarH": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarH.res",
+"save_to_file/path": "uid://dhy6ij7axvn57"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarH_LOD1": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarH_LOD1.res",
+"save_to_file/path": "uid://cpvbmkbww7n81"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarH_LOD2": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarH_LOD2.res",
+"save_to_file/path": "uid://dupmxvinlq5kp"
+},
+"vdknafgha_tier_2_SM_vdknafgha_VarH_LOD3": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://assets/dead/dead grass/vdknafgha_tier_2_SM_vdknafgha_VarH_LOD3.res",
+"save_to_file/path": "uid://0kco7mddnahk"
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1
+gltf/texture_map_mode=1
